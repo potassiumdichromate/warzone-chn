@@ -176,6 +176,19 @@ const Dashboard = () => {
             <button className="btn-secondary" onClick={openGameManual}>
               Manual
             </button>
+            <button
+              className="btn-secondary"
+              onClick={() => navigate('/ai-tracker')}
+              style={{
+                background: 'linear-gradient(135deg, rgba(0,80,120,0.6), rgba(0,180,220,0.3))',
+                border: '1px solid rgba(0,212,255,0.4)',
+                color: '#00d4ff',
+                fontWeight: 800,
+                letterSpacing: '1px',
+              }}
+            >
+              AI TRACKER
+            </button>
           </div>
         </section>
 

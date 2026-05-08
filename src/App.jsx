@@ -4,7 +4,7 @@ import Dashboard from "./pages/dashboard/Dashboard";
 import { Game } from "./pages/game/GamePage";
 import { Leaderboard } from "./pages/leaderboard/index";
 import IAP from "./pages/iap/iap";
-import AITracker from "./pages/ai-tracker/AITracker";
+import OGDashboard from "./pages/og-dashboard/OGDashboard";
 import { WalletProvider } from './contexts/WalletContext';
 import { useWallet } from './contexts/WalletContext';
 import '@rainbow-me/rainbowkit/styles.css';
@@ -41,7 +41,14 @@ function App() {
             />
             <Route path="/leaderboard" element={<Leaderboard />} />
             <Route path="/iap" element={<IAP />} />
-            <Route path="/ai-tracker" element={<AITracker />} />
+            <Route
+              path="/og-dashboard"
+              element={
+                <ProtectedRoute>
+                  <OGDashboard />
+                </ProtectedRoute>
+              }
+            />
           </Routes>
         </div>
       </Router>

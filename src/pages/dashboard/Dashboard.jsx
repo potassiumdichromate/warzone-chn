@@ -178,16 +178,16 @@ const Dashboard = () => {
             </button>
             <button
               className="btn-secondary"
-              onClick={() => navigate('/ai-tracker')}
+              onClick={() => navigate('/og-dashboard')}
               style={{
-                background: 'linear-gradient(135deg, rgba(0,80,120,0.6), rgba(0,180,220,0.3))',
-                border: '1px solid rgba(0,212,255,0.4)',
-                color: '#00d4ff',
+                background: 'linear-gradient(135deg, rgba(80,40,0,0.6), rgba(200,120,0,0.3))',
+                border: '1px solid rgba(245,158,11,0.5)',
+                color: '#f59e0b',
                 fontWeight: 800,
                 letterSpacing: '1px',
               }}
             >
-              AI TRACKER
+              0G DASHBOARD
             </button>
           </div>
         </section>
